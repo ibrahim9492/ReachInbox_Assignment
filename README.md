@@ -4,7 +4,7 @@ A powerful, AI-driven email management system with real-time IMAP synchronizatio
 
 ## 🚀 Live Demo
 
-**URL**: (https://reach-inbox-dusky.vercel.app/)
+**URL**: (https://reach-inbox-assignment-amber.vercel.app/)
 
 ## ✨ Features Implemented
 
